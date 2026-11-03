@@ -1,0 +1,7 @@
+# Perfil de remapeamento do usuário (gerado em tempo de execução)
+perfil.txt
+
+# Arquivos temporários
+*.pdb
+*.tmp
+Thumbs.db
